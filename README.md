@@ -58,7 +58,7 @@ My professional interests include:
 - 🔹 Experienced in **L1/L2 technical support, troubleshooting, incident management, and customer service**.
 - 🔹 Completed **NPower Canada's Network Security Professional program**.
 - 🔹 Completed **Humber Polytechnic's Electronic Security Technical Training (ESTT) bridging program**.
-- 🔹 **Fortinet NSE4 certified**, with practical knowledge of FortiGate and network security.
+- 🔹 **Fortinet NSE5 certified**, with practical knowledge of FortiGate and network security.
 - 🔹 Building hands-on experience through a **Proxmox-based home lab**.
 - 🔹 Studying **IT Business Analysis**, including requirements gathering, process mapping, and stakeholder communication.
 - 🔹 Interested in cybersecurity, AI automation, electronic security, and digital transformation.
@@ -165,7 +165,7 @@ I'm continuously developing my technical and cybersecurity capabilities.
 |:---|:---|
 | CompTIA Security+ | Cybersecurity fundamentals and security operations |
 | Google Cybersecurity Certificate | Security analysis and SOC fundamentals |
-| Fortinet NSE5 / NSE6 | Advanced Fortinet security technologies |
+| Fortinet NSE6 | Advanced Fortinet security technologies |
 | Cybersecurity Fundamentals | Threat detection, incident response, and defensive security |
 | Smart Home Security | Connected devices and electronic security integration |
 | Virtual Reality | Applications of VR in security |
