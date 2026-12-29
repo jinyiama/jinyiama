@@ -7,7 +7,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/jinyiama/jinyiama/blob/main/Designer%20(2).png.png"
+    src="https://github.com/jinyiama/jinyiama/blob/main/Gitbanner.png"
     alt="Jude Inyiama | Cybersecurity and IT Professional"
     width="100%"
   />
