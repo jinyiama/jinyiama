@@ -88,7 +88,7 @@ My cybersecurity foundation combines enterprise IT experience, professional trai
 ### Certifications & Professional Training
 
 - ✅ **Fortinet NSE4 | FortiOS Administrator**
-- ✅ **Fortinet NSE5 | FortAnalyzer 7.6**
+- ✅ **Fortinet NSE5 | FortAnalyzer Analyst 7.6**
 - ✅ **ITIL v3 Foundation**
 - ✅ **Genetec Omnicast Administrator | 2026**
 - ✅ **Genetec Synergis Administrator | 2026**
